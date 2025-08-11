@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Inicio</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='../Estilo/style1.css'>
+    <script src='main.js'></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Acerca de</a></li>
+                <li><a href="#">Contacto</a></li>
+                <li><a href="Iniciosesion.html">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+        <h2>Mi Sitio Web</h2>
+        <nav id="nav-inferior">
+            <ul>
+                <li><button onclick="saludar()">Mensaje</button></li>
+                <li><button onclick="irACalculadora()">Calculadora</button></li>
+                <li><a href="#">Más</a></li>
+            </ul>
+        </nav>
+        <script>
+            function saludar(){
+                alert("Hola Mundo!");
+            }
+            function irACalculadora(){
+                window.location.href = "calculadora.html";
+            }
+        </script>
+    </header>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo dolorem magni dolorum ipsa illo esse ducimus autem
+        tempore nisi eveniet earum, repudiandae fugiat ut quaerat nam expedita dolore ratione placeat quos deserunt! Sed
+        fugiat soluta odio nam ipsam quaerat culpa.
+    </p>
+    <div class="contenedor">
+        <div class="columna-izquierda">
+            <p>
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusantium ratione doloremque, soluta ad
+                ipsum quasi accusamus veritatis voluptatem repellat iusto? Nemo, exercitationem est autem itaque
+                voluptatem quaerat repudiandae aspernatur repellat inventore. Veniam maiores expedita tenetur vitae eum
+                voluptate ratione quae?
+            </p>
+        </div>
+        <div class="columna-derecha">
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Atque velit eaque placeat quos ipsam
+                perferendis blanditiis tempore modi maxime soluta!
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

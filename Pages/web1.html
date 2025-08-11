@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Deltarune Fan Blog</title>
+  <link rel="icon" href="https://www.pngmart.com/files/13/Deltarune-Logo-PNG-Clipart.png" type="image/png">
+  <style>
+    body {
+      background-color: #0f0f1b;
+      color: #ffffff;
+      font-family: 'Verdana', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #1a1a2e;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #444;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #ff79c6;
+    }
+    nav {
+      background-color: #2e2e3a;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #f1f1f1;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #50fa7b;
+    }
+    .content {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+    .post {
+      background-color: #1e1e2f;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-left: 5px solid #ff5555;
+    }
+    .post h2 {
+      color: #ffb86c;
+    }
+    .post p {
+      line-height: 1.6;
+    }
+    footer {
+      background-color: #1a1a2e;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+    #likeBtn {
+      background-color: #6272a4;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+    #likeBtn:hover {
+      background-color: #44475a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Deltarune Blog</h1>
+    <p>¡Explorando el misterioso mundo de Kris, Susie y Ralsei!</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Personajes</a>
+    <a href="#">Teorías</a>
+    <a href="#">Noticias</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <div class="content">
+    <div class="post">
+      <h2>¿Qué hace tan especial a Deltarune?</h2>
+      <p>Deltarune, desarrollado por Toby Fox, combina combate por turnos, historia profunda y humor surrealista. Con cada capítulo, los jugadores exploran un mundo donde cada elección parece importante... ¿o no?</p>
+      <button id="likeBtn">👍 Me gusta (<span id="likeCount">0</span>)</button>
+    </div>
+
+    <div class="post">
+      <h2>Capítulo 3: ¿Qué sabemos hasta ahora?</h2>
+      <p>Se han filtrado pistas sobre lo que podría venir en el Capítulo 3. Nuevos personajes, mecánicas y más secretos del Dark World. ¡Los fans ya están creando teorías al respecto!</p>
+    </div>
+
+    <div class="post">
+      <h2>Personaje destacado: Ralsei</h2>
+      <p>Ralsei es uno de los personajes más queridos. Con su ternura y poder mágico, guía a Kris y Susie a través del caos del Dark World. ¿Qué secretos esconde?</p>
+    </div>
+  </div>
+
+  <footer>
+    Hecho por fans | Deltarune es propiedad de Toby Fox | Sitio experimental Web 1.0 + 2.0
+  </footer>
+
+  <script>
+    let likeCount = 0;
+    const likeBtn = document.getElementById("likeBtn");
+    const likeDisplay = document.getElementById("likeCount");
+
+    likeBtn.addEventListener("click", () => {
+      likeCount++;
+      likeDisplay.textContent = likeCount;
+    });
+  </script>
+</body>
+</html>
